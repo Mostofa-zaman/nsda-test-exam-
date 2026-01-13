@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid main">
+        <a class="navbar-brand" href="#">
+          <img src="./img/logo.jpg" alt="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse mx-5" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link active nav-a"
+                aria-current="page"
+                href="./index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="./aboutus.html"
+                >About US</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="./Contactus.html"
+                >Contact US</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="./faq.html"
+                >FAQ</a
+              >
+            </li>
+          </ul>
+          <form class="d-flex">
+            <button
+              class="btn btn-outline-success"
+              target="_blank"
+              type="submit"
+            >
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+
+    <div class="container">
+  <div class="marquee bg-light p-2 rounded shadow">
+    <p id="demo"></p>
+  </div>
+</div>
+
+<script>
+  const d = new Date();
+  document.getElementById("demo").innerHTML = d;
+</script>
+
+    <!-- from -->
+<div class="container my-5">
+     <h3 class="text-center mb-5">Contact Us</h3>       
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+      <div class="card shadow-lg">
+
+        
+        <div class="card-body p-4">
+         
+
+          <form>
+            <!-- Name -->
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="Enter your name" required>
+            </div>
+
+            <!-- Address -->
+            <div class="mb-3">
+              <label class="form-label">Address</label>
+              <input type="text" class="form-control" placeholder="Enter your address">
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+
+            <!-- Phone -->
+            <div class="mb-3">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="Enter your phone number">
+            </div>
+
+            <!-- Message -->
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="d-grid">
+         <div id="liveAlertPlaceholder">
+
+
+             <button type="button" class="btn btn-primary" id="liveAlertBtn">Submit</button>
+         </div>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- footer -->
+    <footer class="bg-dark text-light pt-4">
+      <div class="container">
+        <div class="row">
+          <!-- About -->
+          <div class="col-md-4 mb-3">
+            <h5>My Website</h5>
+            <p class="small">
+              Building modern and responsive web applications using Bootstrap.
+            </p>
+          </div>
+
+          <!-- Links -->
+          <div class="col-md-4 mb-3">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-light text-decoration-none">Home</a>
+              </li>
+              <li>
+                <a href="#" class="text-light text-decoration-none">About</a>
+              </li>
+              <li>
+                <a href="#" class="text-light text-decoration-none">Services</a>
+              </li>
+              <li>
+                <a href="#" class="text-light text-decoration-none">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-4 mb-3">
+            <h5>Contact</h5>
+            <p class="small mb-1">Email: info@example.com</p>
+            <p class="small mb-0">Phone: +1 234 567 890</p>
+          </div>
+        </div>
+
+        <hr class="border-secondary" />
+
+        <div class="text-center pb-3">
+          <small>© 2026 My Website. All rights reserved.</small>
+        </div>
+      </div>
+    </footer>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="./js/script.js" />
+  </body>
+</html>

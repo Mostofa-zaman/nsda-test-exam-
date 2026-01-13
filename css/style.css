@@ -1,0 +1,128 @@
+.main .navbar-nav a:hover{
+    color: red !important;
+}
+.main {
+    background-color: aqua;
+}
+
+
+.main img{
+    width: 90px;
+    height: 90px;
+    background: transparent !important;
+}
+.des-main h1{
+    font-size: 50px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+.des-main .des{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.packeg-main h1{
+   font-size: 50px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+.packeg-main .packeg{
+ padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.Gallery-main h1{
+   font-size: 50px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+.Gallery-main .Gallery {
+ padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-evenly;
+}
+
+/* about */
+.travel-main h1{
+   font-size: 50px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+.travel-main .travel {
+ padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+.travel-main p {
+ font-size: 20px;
+    align-items: center;
+    text-align: center;
+    padding-top: 10px;
+    margin: 0 auto;
+    width: 70%;
+}
+/* faq */
+.faq h1 {
+ font-size: 60px;
+ padding-bottom: 40px;
+    align-items: center;
+    text-align: center;
+   
+  
+}
+
+  
+
+.date{
+    border: 1px solid black;
+    border-radius: 20px;
+    justify-items: center;
+    align-items: center;
+
+}
+
+ .marquee {
+      overflow: hidden;
+      white-space: nowrap;
+      box-sizing: border-box;
+      border: 1px solid black;
+      margin-bottom: 20px;
+    }
+
+    .marquee p {
+      display: inline-block;
+      padding-left: 100%; /* start from right */
+      animation: marquee 10s linear infinite;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    @keyframes marquee {
+      0%   { transform: translateX(0%); }
+      100% { transform: translateX(-100%); }
+    }
+/* jjjjjjjjjjjjjj */
+ .count{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+    }
+    .counter {
+      font-size: 5rem;
+      color: #FF6231;
+    }
